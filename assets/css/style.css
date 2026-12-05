@@ -489,7 +489,7 @@ p { margin: 0; }
 
 .why-steps {
   position: relative;
-  min-height: 360px;
+  min-height: 400px;
   padding: 28px 30px;
   border-radius: 14px;
   background: rgba(255, 255, 255, 0.55);
@@ -548,6 +548,10 @@ p { margin: 0; }
   color: var(--body-text);
   font-size: 1.02rem;
   line-height: 1.9;
+}
+
+.why-step p + p:not(.why-step-label) {
+  margin-top: 10px;
 }
 
 /* panel3 */
