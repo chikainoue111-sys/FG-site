@@ -331,6 +331,46 @@ p { margin: 0; }
   transition-delay: 0s;
 }
 
+.home-stage.is-static {
+  height: auto;
+  min-height: 0;
+  overflow: visible;
+}
+
+.home-stage.is-static .stage-bg {
+  display: none;
+}
+
+.home-stage.is-static .stage-panels {
+  height: auto;
+  min-height: 0;
+}
+
+.home-stage.is-static .stage-panel {
+  position: relative;
+  inset: auto;
+  display: block;
+  padding: 56px 0;
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  transition: none;
+}
+
+.home-stage.is-static .why-steps {
+  display: grid;
+  min-height: 0;
+  gap: 20px;
+}
+
+.home-stage.is-static .why-step {
+  position: relative;
+  inset: auto;
+  opacity: 1;
+  transform: none;
+  pointer-events: auto;
+}
+
 /* 1〜3枚共通の見出しサイズ */
 .section-catch {
   font-size: var(--stage-catch-size);

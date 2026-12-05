@@ -290,7 +290,12 @@
         const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
         const desktop = window.matchMedia("(min-width: 961px) and (min-height: 700px)").matches;
 
-        if (!window.gsap || !window.ScrollTrigger || !desktop || reduceMotion) return;
+        if (!window.gsap || !window.ScrollTrigger) {
+          document.querySelector(".home-stage").classList.add("is-static");
+          return;
+        }
+
+        if (!desktop || reduceMotion) return;
 
         gsap.registerPlugin(ScrollTrigger);
 
