@@ -890,6 +890,12 @@ p { margin: 0; }
   background: #f7fafc;
 }
 
+.home-improvement {
+  background:
+    linear-gradient(rgba(255, 255, 255, 0.9), rgba(255, 255, 255, 0.9)),
+    url("../img/office-corridor.webp") center / cover no-repeat;
+}
+
 .section-head {
   margin-bottom: 32px;
 }
