@@ -337,6 +337,18 @@ p { margin: 0; }
     url("../img/trust-handshake.webp") center / cover no-repeat;
 }
 
+.panel-why {
+  background:
+    linear-gradient(90deg, rgba(255, 255, 255, 0.94), rgba(255, 255, 255, 0.86)),
+    url("../img/why-meeting.webp") center / cover no-repeat;
+}
+
+.panel-about {
+  background:
+    linear-gradient(90deg, rgba(255, 255, 255, 0.94), rgba(255, 255, 255, 0.86)),
+    url("../img/office-corridor.webp") center / cover no-repeat;
+}
+
 .home-stage.is-static {
   height: auto;
   min-height: 0;
