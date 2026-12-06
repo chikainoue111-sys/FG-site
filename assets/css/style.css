@@ -331,6 +331,12 @@ p { margin: 0; }
   transition-delay: 0s;
 }
 
+.panel-hero {
+  background:
+    linear-gradient(90deg, rgba(255, 255, 255, 0.94), rgba(255, 255, 255, 0.86)),
+    url("../img/trust-handshake.webp") center / cover no-repeat;
+}
+
 .home-stage.is-static {
   height: auto;
   min-height: 0;
@@ -1232,7 +1238,25 @@ body:not(.home-page) .fade-up.is-inview {
   margin-top: 16px;
 }
 
+.detail-card .service-audience {
+  color: var(--navy-700);
+  font-size: 0.88rem;
+  font-weight: 700;
+}
+
+.detail-card p,
+.service-approach p {
+  word-break: auto-phrase;
+  text-wrap: pretty;
+}
+
 /* 事業内容ページ */
+.services-hero {
+  background:
+    linear-gradient(90deg, rgba(255, 255, 255, 0.96), rgba(255, 255, 255, 0.86)),
+    url("../img/audit-desk.webp") center / cover no-repeat;
+}
+
 .service-nav {
   display: flex;
   flex-wrap: wrap;
@@ -1338,6 +1362,7 @@ body:not(.home-page) .fade-up.is-inview {
   .service-page-stack > .detail-card {
     grid-template-columns: 1fr;
   }
+
 }
 
 /* プライバシーポリシー */
