@@ -957,6 +957,20 @@ p { margin: 0; }
   box-shadow: none;
 }
 
+#message .message-visual {
+  max-width: 980px;
+  margin: 0 auto 36px;
+  overflow: hidden;
+  border-radius: 6px;
+}
+
+#message .message-visual img {
+  width: 100%;
+  aspect-ratio: 2 / 1;
+  object-fit: cover;
+  object-position: center 48%;
+}
+
 #message .message-box > p {
   margin: 0;
   color: var(--body-text);
@@ -1137,6 +1151,15 @@ body:not(.home-page) .fade-up.is-inview {
   #message .message-point p {
     font-size: 0.93rem;
     line-height: 2;
+  }
+
+  #message .message-visual {
+    margin-bottom: 28px;
+  }
+
+  #message .message-visual img {
+    aspect-ratio: 4 / 3;
+    object-position: 78% center;
   }
 
   #message .message-points {
