@@ -5,9 +5,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="保険代理店の皆様と共に目指す未来へ。外部監査・内部統制支援・自己点検フォローアップから、提携・事業承継の選択肢の整理まで、保険業界経験者が実務に寄り添って支援します。"
+      content="保険代理店の内部監査の外部委託、自己点検のフォローアップ、外部監査を、保険会社出身者が支援します。指摘で終わらず、改善の選択肢まで具体的にご提示します。"
     />
-    <title>FortGate | 保険代理店の皆様と共に目指す未来へ</title>
+    <title>FortGate | 保険代理店の内部監査の外部委託・外部監査・自己点検フォローアップ</title>
+    <meta property="og:title" content="FortGate | 保険代理店の内部監査の外部委託・外部監査・自己点検フォローアップ" />
+    <meta property="og:description" content="保険代理店の内部監査の外部委託、自己点検のフォローアップ、外部監査を、保険会社出身者が支援します。指摘で終わらず、改善の選択肢まで具体的にご提示します。" />
     <link rel="icon" type="image/png" href="assets/img/favicon.png" />
 
     <script>
@@ -21,7 +23,7 @@
       rel="stylesheet"
     />
 
-    <link rel="stylesheet" href="assets/css/style.css?v=home-gsap-04" />
+    <link rel="stylesheet" href="assets/css/style.css?v=home-gsap-08" />
   </head>
 
   <body class="home-page">
@@ -80,8 +82,7 @@
                 <p class="lead">
                   業務品質・ガバナンス・コンプライアンスに、<br class="mobile-break" />
                   いま必要な取り組みを。<br />
-                  保険業界経験者が、外部監査と実務支援で<br class="mobile-break" />
-                  「続けられる改善」を一緒に形にします。
+                  保険業界経験者が、内部監査の外部委託、自己点検のフォローアップ、第三者視点の外部監査で、「続けられる改善」を一緒に形にします。
                 </p>
 
                 <div class="hero-actions">
@@ -176,8 +177,8 @@
                   <h3>指摘で終わらず、次の一歩へ。</h3>
                   <p>
                     着手順や対応範囲を一緒に整理し、
-                    日々の業務で実践できる改善手順を設計。
-                    改善後の運用定着まで伴走します。
+                    日々の業務に沿った複数の改善の選択肢をご提示。
+                    代理店様による改善後の運用状況を確認します。
                   </p>
                 </article>
               </div>
@@ -205,9 +206,7 @@
                   </p>
 
                   <p>
-                    外部監査・内部統制支援・自己点検フォローアップに加え、<br />
-                    必要に応じて提携・承継・M&amp;Aなど、
-                    将来の選択肢も一緒に整理します。
+                    自己点検フォローアップ・内部監査の外部委託・外部監査に加え、必要に応じて提携・承継・M&amp;Aなど、将来の選択肢も一緒に整理します。
                   </p>
 
                   <div class="about-contact-link">
@@ -223,6 +222,7 @@
               </section>
         </div>
       </div>
+
     </main>
 
     <footer class="site-footer">
@@ -242,7 +242,12 @@
         const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
         const desktop = window.matchMedia("(min-width: 961px) and (min-height: 700px)").matches;
 
-        if (!window.gsap || !window.ScrollTrigger || !desktop || reduceMotion) return;
+        if (!window.gsap || !window.ScrollTrigger) {
+          document.querySelector(".home-stage").classList.add("is-static");
+          return;
+        }
+
+        if (!desktop || reduceMotion) return;
 
         gsap.registerPlugin(ScrollTrigger);
 
